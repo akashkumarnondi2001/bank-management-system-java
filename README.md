@@ -1,6 +1,6 @@
-# 🏦 Bank Account Management System (Java Swing GUI)
+# 🏦 Bank Management System (Java Swing GUI)
 
-A desktop **Bank Account Management System** built in **Java** using **Java Swing** (`javax.swing`) and **AWT** event handling. Designed with an interactive graphical user interface and top menu bar navigation, the application enables users to create bank accounts, process deposits and withdrawals, and check account balances.
+A desktop **Bank Management System** built in **Java** using **Java Swing** (`javax.swing`) and **AWT** event handling. Designed with an interactive graphical user interface and top menu bar navigation, the application enables users to create bank accounts, process deposits and withdrawals, and check account balances.
 
 ---
 
